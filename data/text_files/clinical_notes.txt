@@ -1,0 +1,23 @@
+PATIENT: John Doe
+MRN: 789562
+DOB: 1957-04-12
+DATE: 2025-10-13
+
+CHIEF COMPLAINT:
+Cough and fever.
+
+HISTORY OF PRESENT ILLNESS:
+The patient is a 68-year-old male with a known history of Type 2 Diabetes Mellitus (DM2), non-compliant with medication. He presents to the clinic with a 4-day history of a productive cough, yielding yellowish sputum. He also reports subjective fevers, chills, and shortness of breath upon exertion. He has been feeling progressively fatigued. He denies chest pain but complains of a dull ache in the right side of his chest. His home blood glucose monitoring has been erratic, with recent readings noted to be "very high."
+
+PHYSICAL EXAMINATION:
+Vitals: T 38.9°C, HR 105, BP 145/90 mmHg, RR 22, SpO2 93% on room air.
+General: Appears fatigued and mildly dyspneic.
+Lungs: Decreased breath sounds and crackles noted in the right lower lobe. No wheezing.
+Cardiovascular: Tachycardic but regular rhythm. No murmurs.
+
+ASSESSMENT AND PLAN:
+1.  Suspected community-acquired pneumonia, likely right lower lobe.
+2.  Hyperglycemia secondary to infection and medication non-compliance.
+3.  Order STAT chest X-ray (PA and lateral).
+4.  Order CBC and basic metabolic panel. Will monitor glucose closely.
+5.  Start empiric antibiotics pending further results.

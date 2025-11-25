@@ -1,0 +1,7 @@
+patient_id,test_name,result,unit,date
+789562,glucose,285,mg/dL,2025-10-10
+789562,glucose,310,mg/dL,2025-10-11
+789562,glucose,340,mg/dL,2025-10-12
+789562,glucose,365,mg/dL,2025-10-13
+789562,creatinine,1.3,mg/dL,2025-10-13
+789562,wbc,15.2,K/uL,2025-10-13
